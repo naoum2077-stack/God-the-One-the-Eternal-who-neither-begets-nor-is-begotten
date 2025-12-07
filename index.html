@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الله الأحد الصمد الذي لم يلد ولم يولد - ForexAI Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>الله الأحد الصمد الذي لم يلد ولم يولد</h1>
+            <h2>ForexAI Pro - Advanced Trading Intelligence System</h2>
+            <p>Professional AI-Powered Forex Analysis Engine</p>
+        </header>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="pair-select">Select Currency Pair:</label>
+                <select id="pair-select">
+                    <!-- Majors -->
+                    <optgroup label="Major Currency Pairs">
+                        <option value="EUR/USD">EUR/USD - Euro / US Dollar</option>
+                        <option value="USD/JPY">USD/JPY - US Dollar / Japanese Yen</option>
+                        <option value="GBP/USD">GBP/USD - British Pound / US Dollar</option>
+                        <option value="USD/CHF">USD/CHF - US Dollar / Swiss Franc</option>
+                        <option value="USD/CAD">USD/CAD - US Dollar / Canadian Dollar</option>
+                        <option value="AUD/USD">AUD/USD - Australian Dollar / US Dollar</option>
+                        <option value="NZD/USD">NZD/USD - New Zealand Dollar / US Dollar</option>
+                    </optgroup>
+                    
+                    <!-- Crosses -->
+                    <optgroup label="Cross Currency Pairs">
+                        <option value="EUR/GBP">EUR/GBP - Euro / British Pound</option>
+                        <option value="EUR/JPY">EUR/JPY - Euro / Japanese Yen</option>
+                        <option value="EUR/CHF">EUR/CHF - Euro / Swiss Franc</option>
+                        <option value="EUR/AUD">EUR/AUD - Euro / Australian Dollar</option>
+                        <option value="EUR/CAD">EUR/CAD - Euro / Canadian Dollar</option>
+                        <option value="EUR/NZD">EUR/NZD - Euro / New Zealand Dollar</option>
+                        <option value="GBP/JPY">GBP/JPY - British Pound / Japanese Yen</option>
+                        <option value="GBP/CHF">GBP/CHF - British Pound / Swiss Franc</option>
+                        <option value="GBP/AUD">GBP/AUD - British Pound / Australian Dollar</option>
+                        <option value="GBP/CAD">GBP/CAD - British Pound / Canadian Dollar</option>
+                        <option value="GBP/NZD">GBP/NZD - British Pound / New Zealand Dollar</option>
+                        <option value="JPY/CHF">JPY/CHF - Japanese Yen / Swiss Franc</option>
+                        <option value="AUD/JPY">AUD/JPY - Australian Dollar / Japanese Yen</option>
+                        <option value="CAD/JPY">CAD/JPY - Canadian Dollar / Japanese Yen</option>
+                        <option value="NZD/JPY">NZD/JPY - New Zealand Dollar / Japanese Yen</option>
+                        <option value="CHF/JPY">CHF/JPY - Swiss Franc / Japanese Yen</option>
+                        <option value="AUD/CAD">AUD/CAD - Australian Dollar / Canadian Dollar</option>
+                        <option value="AUD/CHF">AUD/CHF - Australian Dollar / Swiss Franc</option>
+                        <option value="AUD/NZD">AUD/NZD - Australian Dollar / New Zealand Dollar</option>
+                        <option value="CAD/CHF">CAD/CHF - Canadian Dollar / Swiss Franc</option>
+                        <option value="NZD/CHF">NZD/CHF - New Zealand Dollar / Swiss Franc</option>
+                        <option value="NZD/CAD">NZD/CAD - New Zealand Dollar / Canadian Dollar</option>
+                    </optgroup>
+                </select>
+            </div>
+            
+            <div class="control-group">
+                <label>Select Timeframe:</label>
+                <div class="timeframes" id="timeframes">
+                    <button class="timeframe-btn" data-timeframe="1min">1m</button>
+                    <button class="timeframe-btn" data-timeframe="5min">5m</button>
+                    <button class="timeframe-btn" data-timeframe="15min">15m</button>
+                    <button class="timeframe-btn" data-timeframe="30min">30m</button>
+                    <button class="timeframe-btn" data-timeframe="45min">45m</button>
+                    <button class="timeframe-btn" data-timeframe="1h">1H</button>
+                    <button class="timeframe-btn" data-timeframe="2h">2H</button>
+                    <button class="timeframe-btn" data-timeframe="3h">3H</button>
+                    <button class="timeframe-btn" data-timeframe="4h">4H</button>
+                    <button class="timeframe-btn" data-timeframe="1day">1D</button>
+                    <button class="timeframe-btn" data-timeframe="1week">1W</button>
+                </div>
+                <input type="hidden" id="timeframe-select" value="1h">
+            </div>
+            
+            <div class="control-group">
+                <button id="analyze-btn">Start Professional Analysis</button>
+            </div>
+        </div>
+
+        <div id="status-message" class="status"></div>
+
+        <div id="analysis-result" class="result">
+            <h3>Professional Analysis Result:</h3>
+            <p id="prediction-text">...</p>
+            <p class="confidence">Prediction Confidence: <span id="confidence-percent">0%</span></p>
+            
+            <div class="indicators">
+                <h4>Technical Indicators:</h4>
+                <div class="indicator-item">
+                    <span>MFI (14):</span>
+                    <span id="mfi-value" class="indicator-value">0</span>
+                </div>
+                <div class="indicator-item">
+                    <span>RSI (14):</span>
+                    <span id="rsi-value" class="indicator-value">0</span>
+                </div>
+                <div class="indicator-item">
+                    <span>Stochastic %K:</span>
+                    <span id="stoch-value" class="indicator-value">0</span>
+                </div>
+                <div class="indicator-item">
+                    <span>ADX (14):</span>
+                    <span id="adx-value" class="indicator-value">0</span>
+                </div>
+                <div class="indicator-item">
+                    <span>ATR (14):</span>
+                    <span id="atr-value" class="indicator-value">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="technical-analysis" class="technical-analysis">
+            <div class="analysis-section">
+                <h4>Indicator Analysis</h4>
+                <div id="indicators-analysis">Analyzing indicators...</div>
+            </div>
+            
+            <div class="analysis-section">
+                <h4>Timeframe Strategy</h4>
+                <div id="strategy-info" class="strategy-info">
+                    <p>Loading timeframe strategy...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trading Chart Container -->
+        <div id="tradingview-chart"></div>
+
+        <div class="api-key-section">
+            <label for="api-key-input">Enter Twelve Data API Key:</label>
+            <input type="text" id="api-key-input" placeholder="Enter your API Key here..." value="d64fffadfa3942409352e31b63b874fa">
+            <button id="update-api-key-btn">Update API Key</button>
+        </div>
+        
+        <footer>
+            <p>ForexAI Pro - Advanced Trading Intelligence System | Powered by Divine Wisdom</p>
+        </footer>
+    </div>
+
+    <script src="indicators.js"></script>
+    <script src="analysis-engine.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

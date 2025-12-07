@@ -1,0 +1,401 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0a0e17;
+    color: #e0e0e0;
+    padding: 10px;
+    direction: rtl;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #0f172a;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #3b82f6;
+    font-size: 2em;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+header h2 {
+    color: #60a5fa;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 1.1em;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #1e293b;
+    border-radius: 8px;
+}
+
+.control-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.control-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #cbd5e1;
+    font-weight: bold;
+}
+
+select, button, input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-size: 1em;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+.result {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    display: none;
+}
+
+.prediction-up {
+    background-color: rgba(34, 197, 94, 0.2);
+    border: 1px solid #22c55e;
+}
+
+.prediction-down {
+    background-color: rgba(239, 68, 68, 0.2);
+    border: 1px solid #ef4444;
+}
+
+.prediction-wait {
+    background-color: rgba(251, 191, 36, 0.2);
+    border: 1px solid #fbbf24;
+}
+
+.result h3 {
+    margin-bottom: 10px;
+    color: #3b82f6;
+    font-size: 1.3em;
+}
+
+.confidence {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.indicators {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: rgba(30, 41, 59, 0.7);
+    border-radius: 6px;
+}
+
+.indicator-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    padding: 5px;
+    border-bottom: 1px solid #334155;
+}
+
+.indicator-value.up {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+.indicator-value.down {
+    color: #ef4444;
+    font-weight: bold;
+}
+
+#tradingview-chart {
+    margin-top: 20px;
+    height: 400px;
+    display: none;
+}
+
+.api-key-section {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #1e293b;
+    border-radius: 8px;
+}
+
+.api-key-section label {
+    display: block;
+    margin-bottom: 10px;
+    color: #cbd5e1;
+    font-weight: bold;
+}
+
+.status {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    display: none;
+}
+
+.status.loading {
+    background-color: rgba(59, 130, 246, 0.2);
+    border: 1px solid #3b82f6;
+    color: #93c5fd;
+}
+
+.status.error {
+    background-color: rgba(239, 68, 68, 0.2);
+    border: 1px solid #ef4444;
+    color: #fca5a5;
+}
+
+.technical-analysis {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #1e293b;
+    border-radius: 8px;
+    display: none;
+}
+
+.analysis-section {
+    margin-bottom: 15px;
+}
+
+.analysis-section h4 {
+    color: #3b82f6;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.strategy-info {
+    background-color: rgba(30, 41, 59, 0.7);
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+.strategy-info p {
+    margin-bottom: 8px;
+}
+
+.timeframes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.timeframe-btn {
+    flex: 1;
+    min-width: 50px;
+    padding: 8px;
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    color: #e2e8f0;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.timeframe-btn.active {
+    background-color: #2563eb;
+    border-color: #3b82f6;
+}
+
+footer {
+    margin-top: 20px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.9em;
+    padding-top: 15px;
+    border-top: 1px solid #334155;
+}
+
+/* Responsive design for mobile phones */
+@media (max-width: 768px) {
+    body {
+        padding: 5px;
+    }
+    
+    .container {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    header h2 {
+        font-size: 1.3em;
+    }
+    
+    header p {
+        font-size: 1em;
+    }
+    
+    .controls {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+    
+    .control-group {
+        min-width: 100%;
+    }
+    
+    .timeframes {
+        gap: 4px;
+    }
+    
+    .timeframe-btn {
+        min-width: 40px;
+        padding: 6px;
+        font-size: 0.8em;
+    }
+    
+    .result {
+        padding: 12px;
+    }
+    
+    .result h3 {
+        font-size: 1.2em;
+    }
+    
+    .indicators {
+        padding: 12px;
+    }
+    
+    .indicator-item {
+        flex-direction: column;
+        gap: 5px;
+        padding: 8px;
+    }
+    
+    #tradingview-chart {
+        height: 300px;
+    }
+    
+    .technical-analysis {
+        padding: 12px;
+    }
+    
+    .analysis-section h4 {
+        font-size: 1.1em;
+    }
+    
+    .strategy-info {
+        font-size: 0.8em;
+        padding: 10px;
+    }
+    
+    .api-key-section {
+        padding: 12px;
+        margin-top: 20px;
+    }
+    
+    select, button, input {
+        padding: 10px;
+        font-size: 0.9em;
+    }
+}
+
+/* Extra small devices (phones, 480px and down) */
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    header h1 {
+        font-size: 1.5em;
+    }
+    
+    header h2 {
+        font-size: 1.1em;
+    }
+    
+    .timeframes {
+        gap: 3px;
+    }
+    
+    .timeframe-btn {
+        min-width: 35px;
+        padding: 5px;
+        font-size: 0.7em;
+    }
+    
+    #tradingview-chart {
+        height: 250px;
+    }
+    
+    .result h3 {
+        font-size: 1.1em;
+    }
+    
+    .confidence {
+        font-size: 1em;
+    }
+}
+
+/* Larger screens (desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1400px;
+        padding: 30px;
+    }
+    
+    header h1 {
+        font-size: 2.5em;
+    }
+    
+    header h2 {
+        font-size: 1.8em;
+    }
+    
+    .controls {
+        padding: 20px;
+    }
+    
+    #tradingview-chart {
+        height: 500px;
+    }
+}
